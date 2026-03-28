@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f2f2f7;
+  min-height: 100vh;
+  padding: 24px 16px 48px;
+}
+
+h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1c1c1e;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #8e8e93;
+  margin-bottom: 24px;
+}
+
+.progress-bar-wrap {
+  background: #e5e5ea;
+  border-radius: 99px;
+  height: 6px;
+  margin-bottom: 24px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background: #34c759;
+  height: 100%;
+  border-radius: 99px;
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+.section-title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #8e8e93;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0 4px;
+  margin-bottom: 8px;
+  margin-top: 24px;
+}
+
+.list {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.07);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 16px;
+  border-bottom: 1px solid #f2f2f7;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s;
+  user-select: none;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.item:active {
+  background: #f2f2f7;
+}
+
+.checkbox {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid #c7c7cc;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.checkbox svg {
+  opacity: 0;
+  transform: scale(0.5);
+  transition: all 0.2s ease;
+}
+
+.item.checked .checkbox {
+  background: #34c759;
+  border-color: #34c759;
+}
+
+.item.checked .checkbox svg {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.label {
+  font-size: 1rem;
+  color: #1c1c1e;
+  line-height: 1.4;
+  transition: color 0.2s, text-decoration 0.2s;
+  flex: 1;
+}
+
+.item.checked .label {
+  color: #8e8e93;
+  text-decoration: line-through;
+}
+
+.reset-btn {
+  display: block;
+  margin: 28px auto 0;
+  background: none;
+  border: 1.5px solid #c7c7cc;
+  color: #8e8e93;
+  font-size: 0.9rem;
+  padding: 10px 28px;
+  border-radius: 99px;
+  cursor: pointer;
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.reset-btn:active {
+  background: #e5e5ea;
+}

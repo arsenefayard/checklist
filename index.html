@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liste</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1 id="page-title">Liste des choses à amener à ton cher fils</h1>
+  <p class="subtitle" id="page-subtitle">Appuie sur un élément pour le cocher</p>
+
+  <div class="progress-bar-wrap">
+    <div class="progress-bar" id="progress"></div>
+  </div>
+
+  <div class="list" id="list-1">
+    <div class="item" onclick="toggle(this)">
+      <div class="checkbox">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <polyline points="2,7 6,11 12,3" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span class="label">Haltères</span>
+    </div>
+    <div class="item" onclick="toggle(this)">
+      <div class="checkbox">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <polyline points="2,7 6,11 12,3" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span class="label">Vêtements</span>
+    </div>
+    <div class="item" onclick="toggle(this)">
+      <div class="checkbox">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <polyline points="2,7 6,11 12,3" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span class="label">Chemise</span>
+    </div>
+    <div class="item" onclick="toggle(this)">
+      <div class="checkbox">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <polyline points="2,7 6,11 12,3" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span class="label">Machine à coudre (si possible)</span>
+    </div>
+    <div class="item" onclick="toggle(this)">
+      <div class="checkbox">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <polyline points="2,7 6,11 12,3" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span class="label">Table du jardin</span>
+    </div>
+    <div class="item" onclick="toggle(this)">
+      <div class="checkbox">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <polyline points="2,7 6,11 12,3" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span class="label">4 chaises</span>
+    </div>
+    <div class="item" onclick="toggle(this)">
+      <div class="checkbox">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <polyline points="2,7 6,11 12,3" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span class="label">Livres dont tu m'as parlé</span>
+    </div>
+    <div class="item" onclick="toggle(this)">
+      <div class="checkbox">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <polyline points="2,7 6,11 12,3" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span class="label">Crème pour main</span>
+    </div>
+  </div>
+
+  <button class="reset-btn" onclick="resetAll()">Tout décocher</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
